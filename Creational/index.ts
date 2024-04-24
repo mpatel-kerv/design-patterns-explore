@@ -1,0 +1,1 @@
+console.log("Learn about creational design patterns here!");
